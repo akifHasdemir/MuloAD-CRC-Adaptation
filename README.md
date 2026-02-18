@@ -1,5 +1,6 @@
 # MuloAD: A Multi-Omics Integration Model Utilizing Graph Convolutional Networks for Alzheimer's Disease Diagnosis and Biomarker Identification
 
+This repository archives the datasets and Python scripts employed in the paper["MuloAD: A Multi-Omics Integration Model Utilizing Graph Convolutional Networks for Alzheimer's Disease Diagnosis and Biomarker Identification"](https://doi.org/) published in European Journal of Neuroscience. The published article is freely available via [the link](https://) Coming soon.
 ## Features
 
 - Integration of multiple omics data types (e.g., genomics, transcriptomics, proteomics)
