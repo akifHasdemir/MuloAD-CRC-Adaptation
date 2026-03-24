@@ -1,5 +1,6 @@
 """ Example for classification
 """
+import os
 from train_test import train_test
 
 if __name__ == "__main__":    
@@ -10,12 +11,19 @@ if __name__ == "__main__":
     lr_e_pretrain = 1e-3
     lr_e = 5e-4
     lr_c = 1e-3
+    num_rep = 5
     
     if data_folder == 'ROSMAP':
         num_class = 2
     if data_folder == 'BRCA':
         num_class = 5
     
-    train_test(data_folder, view_list, num_class,
-               lr_e_pretrain, lr_e, lr_c, 
-               num_epoch_pretrain, num_epoch)             
+    for rep in range(1, num_rep + 1):
+        print(f"\n{'='*50}")
+        print(f"Replicate {rep}/{num_rep}")
+        print(f"{'='*50}")
+        save_folder = os.path.join(data_folder, "models", str(rep))
+        train_test(data_folder, view_list, num_class,
+                   lr_e_pretrain, lr_e, lr_c, 
+                   num_epoch_pretrain, num_epoch,
+                   save_model_folder=save_folder)             
