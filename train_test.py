@@ -137,6 +137,9 @@ def train_test(data_folder, view_list, num_class,
     elif data_folder == 'PD_GSE8397_GPL96':
         adj_parameter = 2
         dim_he_list = [200,200,100]
+    elif data_folder in ('CRC', 'CRC_AUT', 'CRC_IND'):
+        adj_parameter = 2
+        dim_he_list = [200,200,100]
     else:
         adj_parameter = 2
         dim_he_list = [200,200,100]
